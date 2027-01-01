@@ -23,5 +23,17 @@
         "9D:AF:2A:A8:50:4B:34:17:6D:1D:74:8A:FD:39:AC:2F:99:34:52:C2:2F:A7:64:34:68:B9:F5:0D:2A:E3:4A:40"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.com.arenatotal.twa",
+      "sha256_cert_fingerprints": [
+        "B0:C2:5F:A2:67:04:F7:FA:73:D4:24:D1:47:34:25:8D:EC:A5:88:BA:BF:E6:79:91:F7:41:71:C7:68:43:E8:48"
+      ]
+    }
   }
 ]
